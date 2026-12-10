@@ -8,9 +8,6 @@
   <img width="735" alt="flarentine" src="https://github.com/user-attachments/assets/d4a89e41-d0f7-4828-8a97-f44c3b0dc060">
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1500&color=808080&center=true&vCenter=true&width=320&height=24&lines=proficiency+in+web+exploitation" alt="proficiency in web exploitation">
-</p>
 
 <p align="center">
   <a href="https://flarentine.org"><img src="https://img.shields.io/badge/flarentine.org-000000?style=flat-square&logo=safari&logoColor=white" alt="website"></a>
