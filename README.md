@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/flarentine/loonie"><img src="https://img.shields.io/badge/view-000000?style=flat-square&logo=github&logoColor=white" alt="view loonie"></a>
+  <a href="https://github.com/flarentine/loonie64"><img src="https://img.shields.io/badge/view-000000?style=flat-square&logo=github&logoColor=white" alt="view loonie"></a>
 </p>
 
 <br>
