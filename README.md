@@ -3,7 +3,7 @@
 <h1 align="center">flarentine</h1>
 
 <p align="center">
-  <code>offensive security&nbsp;&nbsp;·&nbsp;&nbsp;reverse engineering&nbsp;&nbsp;·&nbsp;&nbsp;exploit development</code>
+  <code>offensive security&nbsp;&nbsp;·&nbsp;&nbsp;reverse engineering </code>
 </p>
 
 <p align="center">
